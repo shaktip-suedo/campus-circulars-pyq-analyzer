@@ -9,6 +9,7 @@ export default function App() {
   const [health, setHealth] = useState({ status: "checking", indexed_chunks: 0 });
 
   async function refreshHealth() {
+    setHealth((prev) => ({ ...prev, status: "checking" }));
     try {
       const data = await checkHealth();
       setHealth(data);
@@ -39,24 +40,26 @@ export default function App() {
             </div>
           </div>
 
-          <div className="flex items-center gap-2 text-xs font-medium px-3 py-1.5 rounded-full border border-slate-200 bg-slate-50 w-fit">
+          <button
+            type="button"
+            onClick={refreshHealth}
+            className="flex items-center gap-2 text-xs font-medium px-3 py-1.5 rounded-full border border-slate-200 bg-slate-50 hover:bg-slate-100 transition w-fit cursor-pointer"
+          >
             <span
               className={`w-2 h-2 rounded-full ${
                 health.status === "ok"
                   ? "bg-emerald-500"
                   : health.status === "checking"
-                  ? "bg-amber-400"
+                  ? "bg-amber-400 animate-pulse"
                   : "bg-rose-500"
               }`}
             />
-            {health.status === "ok" && (
-              <span>API Connected • {health.indexed_chunks} chunks indexed</span>
-            )}
-            {health.status === "checking" && <span>Connecting to API...</span>}
+            {health.status === "ok" && <span>System Ready</span>}
+            {health.status === "checking" && <span>Waking up server...</span>}
             {health.status === "offline" && (
-              <span className="text-rose-600">Backend Offline</span>
+              <span className="text-rose-600">Server Offline • Retry</span>
             )}
-          </div>
+          </button>
         </div>
       </header>
 
