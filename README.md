@@ -1,19 +1,26 @@
 <div align="center">
 
-# Campus Circulars & PYQ Exam Analyzer
+<h1>Campus Circulars &amp; PYQ Exam Analyzer</h1>
 
-**Ask university circulars with exact page-level citations and turn Previous Year Question (PYQ) papers into a high-priority study roadmap.**
+<p><strong>Ask university circulars with exact page-level citations and turn Previous Year Question (PYQ) papers into a high-priority study roadmap.</strong></p>
 
-[https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white]
-[https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white]
-[https://img.shields.io/badge/LangChain-LCEL-1C3C3C?style=for-the-badge]
-[https://img.shields.io/badge/Google%20Gemini-API-4285F4?style=for-the-badge&logo=google&logoColor=white]
-[https://img.shields.io/badge/ChromaDB-Vector%20Store-FF6F00?style=for-the-badge]
-[https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black]
-[https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white]
-[https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white]
+<p>
+  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/LangChain-LCEL-1C3C3C?style=for-the-badge" alt="LangChain" />
+  <img src="https://img.shields.io/badge/Google%20Gemini-API-4285F4?style=for-the-badge&logo=google&logoColor=white" alt="Gemini" />
+  <img src="https://img.shields.io/badge/ChromaDB-Vector%20Store-FF6F00?style=for-the-badge" alt="ChromaDB" />
+  <img src="https://img.shields.io/badge/React-Vite-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Tailwind%20CSS-v4-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Docker-Ready-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+</p>
 
-[Live App (Vercel)](#) • [API Swagger Docs (Render)](#) • [Architecture](#system-architecture) • [Quick Start](#quick-start-local-setup)
+<p>
+  <a href="#">Live App (Vercel)</a> •
+  <a href="#">API Swagger Docs (Render)</a> •
+  <a href="#system-architecture">Architecture</a> •
+  <a href="#quick-start-local-setup">Quick Start</a>
+</p>
 
 </div>
 
